@@ -1,0 +1,19 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.quiz-container{
+    color:black;
+    width: 400px;
+    margin: auto;
+}
+
+.option{
+    display: block;
+    color:blue;
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
